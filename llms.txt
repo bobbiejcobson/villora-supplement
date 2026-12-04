@@ -1,0 +1,29 @@
+# Villora Independent Guide
+
+> Independent, affiliate-funded information site about Villora, a dietary supplement for gut wellness. Not the manufacturer or seller. Facts checked 4 December 2026.
+
+## Key facts
+- Capsule form; 1 capsule daily with a meal and a full glass of water; 30 capsules per bottle.
+- Label allergen line: contains tree nuts (walnut).
+- Sold online through the official website; USA shipping only.
+- Refunds within 60 days of purchase require a return authorization; buyer pays return shipping.
+- No clinical trial of the finished product was found.
+- Label lines (per serving): Oat Bran Powder (Avena sativa) Part of 695 mg proprietary blend; Flax Seed Powder (Linum usitatissimum) Part of 695 mg proprietary blend; Psyllium Husk Powder (Plantago ovata) Part of 695 mg proprietary blend; Apple Pectin Powder (Malus spp.) Part of 695 mg proprietary blend; Konjac Root Powder (Amorphophallus konjac) Part of 695 mg proprietary blend; Black Walnut Hull Powder (Juglans nigra) Part of 695 mg proprietary blend; Plum Powder (Prunus domestica) Part of 695 mg proprietary blend; Lactobacillus acidophilus 1.5 billion CFU (at manufacture)
+- Prices per order page: 2 Bottles $69/bottle, total $138 (Plus $9.99 shipping), 6 Bottles $49/bottle, total $294 (Free shipping + 2 free guides), 4 Bottles $59/bottle, total $236 (Free shipping + 2 free guides)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://villora-supplement.vercel.app/): overview and product information
+- [Benefits](https://villora-supplement.vercel.app/#benefits)
+- [How It Works](https://villora-supplement.vercel.app/#how-it-works)
+- [Ingredients](https://villora-supplement.vercel.app/#ingredients)
+- [Pricing](https://villora-supplement.vercel.app/#pricing)
+- [FAQ](https://villora-supplement.vercel.app/#faqs)
+- [Sources](https://villora-supplement.vercel.app/#sources): educational resources
+- [Privacy Policy](https://villora-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://villora-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://villora-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://villora-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://villora-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://villora-supplement.vercel.app/refund-policy/)
